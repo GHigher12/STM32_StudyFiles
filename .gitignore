@@ -1,0 +1,33 @@
+# 编译构建目录
+cmake-build-*/
+build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+
+# IDE配置文件
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 日志文件
+*.log
+JLinkLog.txt
+cmake-log.txt
+
+# 临时备份文件
+*.bak
+*.tmp
+
+# MDK编译输出
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/*.uvguix.*

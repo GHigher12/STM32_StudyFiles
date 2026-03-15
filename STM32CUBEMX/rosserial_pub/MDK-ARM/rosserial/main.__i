@@ -1,0 +1,6 @@
+--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -W -O3 --apcs=interwork --split_sections -I ../Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ..\MDK-ARM -I ..\RosLibs --cpp
+-IC:\Users\25354\Desktop\STM32\STM32CUBEMX\rosserial_pub\MDK-ARM\RTE
+-ID:\MDK5\ARM\PACK\ARM\CMSIS\4.5.0\CMSIS\Include
+-ID:\MDK5\ARM\PACK\Keil\STM32F1xx_DFP\2.2.0\Device\Include
+-D__UVISION_VERSION="521" -D_RTE_ -DSTM32F10X_HD -DUSE_HAL_DRIVER -DSTM32F103xE
+-o rosserial\main.o --omf_browse rosserial\main.crf --depend rosserial\main.d "../Src/main.c"
